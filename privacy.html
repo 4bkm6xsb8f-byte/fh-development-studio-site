@@ -205,7 +205,8 @@
             <div class="content-block" id="fhwordguess">
               <h2>FHWordGuess</h2>
               <p>
-                FHWordGuess is a word game with no account of ours and no sign-up. It shows no ads and contains no tracking and no analytics.
+                FHWordGuess is a word game with no account of ours and no sign-up. It shows no ads and contains no tracking and no analytics. Playing sends nothing to FH Development Studio.
+                From version 1.6 the app has optional messaging between Game Center friends: messages, the Game Center player IDs and display name that go with them, and any reports are stored in a database we operate on Apple's iCloud, are not end-to-end encrypted, and can be read by FH Development Studio to act on reports. They are used for nothing else and can be deleted on request.
                 Leaderboards and achievements are optional and run on Game Center, using the player's own Game Center account: the scores and achievements posted there are held by Apple under Apple's own privacy terms, and a player who is not signed in to Game Center can play the game in full without posting anything.
                 When a player is signed in, the app also reads that player's own streak and win numbers back from Game Center and keeps a copy on the device, so a streak carries on after a reinstall or on a new device; it reads no one else's scores.
                 Game history and statistics are stored on the device using Apple's SwiftData framework, as are the player's settings and daily-puzzle progress. If the player is signed in to iCloud, that history is also synced through Apple's CloudKit into the player's own private iCloud database, and the settings (Hard Mode, reminders, theme, and background style) and daily-puzzle progress are synced through iCloud's key-value storage, so they are available on the player's other devices and survive a reinstall.
@@ -301,8 +302,8 @@
               <h2>User Control</h2>
               <p>
                 What a user can do depends on how the product stores data, so check the section for the app you are using.
-                In the apps with no account — FHWebCheck, FHCams, FHNetworkMap, FHShot, FHDarts, and FHWordGuess — the data lives on the device, can be edited or removed inside the app, and is removed when the app is deleted, subject to device behavior, operating system settings, and backup configuration.
-                FHDarts and FHWordGuess also sync to the user's own iCloud account: both keep their game history in a private iCloud database, and FHWordGuess additionally syncs its settings and daily-puzzle progress through iCloud's key-value storage, so those come back after a reinstall. That copy belongs to the user's Apple account, not to FH Development Studio; signing out of iCloud or turning iCloud off for the app stops syncing, and the iCloud copy is managed through the user's own Apple account settings.
+                In the apps with no account — FHWebCheck, FHCams, FHNetworkMap, FHShot, FHDarts, and FHWordGuess — the data lives on the device, can be edited or removed inside the app, and is removed when the app is deleted, subject to device behavior, operating system settings, and backup configuration. The exception is messages sent through FHWordGuess's optional messaging, which stay until they are removed.
+                FHDarts and FHWordGuess also sync to the user's own iCloud account: both keep their game history in a private iCloud database, and FHWordGuess additionally syncs its settings and daily-puzzle progress through iCloud's key-value storage, so those come back after a reinstall, and, for messages, uses a database the company operates. The private iCloud copy belongs to the user's Apple account, not to FH Development Studio; signing out of iCloud or turning iCloud off for the app stops syncing, and the iCloud copy is managed through the user's own Apple account settings.
                 In the apps with an account — Mydeas, BarCrawl, TableHop, FHBuildingSearch, and CleanRecord.co — a user can update their profile, export or request a copy of their data where the product offers it, and delete the account from inside the app or the website. Deleting the account removes the records tied to it, and each product's own policy sets out exactly what is removed and how long a request takes.
               </p>
             </div>
@@ -337,7 +338,7 @@
             </div>
             <div class="content-block">
               <h2>Last Updated</h2>
-              <p>December 3, 2026</p>
+              <p>December 5, 2026</p>
             </div>
           </div>
         </div>
