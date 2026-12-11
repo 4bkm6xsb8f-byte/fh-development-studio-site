@@ -316,6 +316,59 @@ section[id],
   box-shadow: 0 0 0 5px rgba(140, 226, 157, 0.12);
 }
 
+/* Homepage hero photo. Sits in the right-hand column where the What We Build
+   panel used to be; that panel now runs full width underneath (.hero-strip). */
+.hero-photo {
+  position: relative;
+  margin: 0;
+  align-self: stretch;
+  min-height: 420px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: var(--shadow-strong);
+  background: rgba(10, 42, 108, 0.6);
+}
+
+.hero-photo picture,
+.hero-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-photo img {
+  object-fit: cover;
+  object-position: 50% 40%;
+}
+
+.hero-photo figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 48px 22px 18px;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  background: linear-gradient(180deg, rgba(10, 42, 108, 0) 0%, rgba(10, 42, 108, 0.86) 100%);
+}
+
+.hero-strip {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 56px;
+}
+
+.hero-strip .hero-stat-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.hero-strip .hero-stat {
+  min-height: 0;
+}
+
 .hero-panel {
   padding: 28px;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(242, 247, 255, 0.92) 100%);
@@ -1837,6 +1890,8 @@ section[id],
   .app-copy p { margin-left: 0; margin-right: 0; }
   .app-actions { justify-content: flex-start; }
   .hero-stat-grid { grid-template-columns: 1fr 1fr; }
+  .hero-strip .hero-stat-grid { grid-template-columns: 1fr 1fr; }
+  .hero-photo { min-height: 0; aspect-ratio: 4 / 3; }
 
   /* Apps page and product showcases */
   .product-body,
@@ -1956,6 +2011,8 @@ section[id],
   .hero-stat-grid,
   .feature-grid,
   .service-grid { grid-template-columns: 1fr; }
+  .hero-strip .hero-stat-grid { grid-template-columns: 1fr; }
+  .hero-strip { padding-bottom: 40px; }
   .app-showcase { grid-template-columns: 1fr; }
   .forms-layout {
     grid-template-columns: 1fr;
