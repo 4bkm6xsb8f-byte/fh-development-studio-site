@@ -111,7 +111,7 @@
               "name": "My FHShot screenshots are blank. What is wrong?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "macOS needs Screen Recording permission before any app can capture the screen. Without it, the capture still saves, but the image comes out blank, black, or showing only your wallpaper. Open System Settings, go to Privacy & Security, then Screen Recording, turn FHShot on, and relaunch the app. FHShot also shows a warning row in its menu when the permission is missing, and clicking that row takes you there."
+                "text": "macOS needs Screen Recording permission before any app can capture the screen. Without it, the capture still saves, but the image comes out blank, black, or showing only your wallpaper. Open System Settings, go to Privacy & Security, then Screen Recording, and turn FHShot on. FHShot also shows a warning row in its menu while the permission is missing, and clicking that row takes you there; the row clears the next time you open the menu, with no need to restart the app."
               }
             },
             {
@@ -746,8 +746,8 @@
               <p>
                 macOS needs Screen Recording permission before any app can capture the screen. Without it, the capture still saves, but the
                 image comes out blank, black, or showing only your wallpaper. Open System Settings, go to Privacy &amp; Security, then Screen
-                Recording, turn FHShot on, and relaunch the app. FHShot also shows a warning row in its menu when the permission is missing,
-                and clicking that row takes you there.
+                Recording, and turn FHShot on. FHShot also shows a warning row in its menu while the permission is missing, and clicking
+                that row takes you there; the row clears the next time you open the menu, with no need to restart the app.
               </p>
             </div>
             <div class="content-block">
@@ -756,6 +756,15 @@
                 FHShot runs in the macOS App Sandbox, which the Mac App Store requires, so it cannot write anywhere until you grant it a
                 folder. It asks on your first capture, and then remembers that choice, so you only do it once. Open Save Folder and Choose
                 Save Folder are both in the menu if you want to look or move it later.
+              </p>
+            </div>
+            <div class="content-block">
+              <h2>I have more than one display. Which one gets captured?</h2>
+              <p>
+                A plain Full Screen capture takes your main display. With more than one display attached, the menu lists them under Full
+                Screen: pick one by name to capture just that display, or All Displays to capture every one at once, which saves a file per
+                display starting with the main one. The list appears only while more than one display is attached, and picking a display
+                captures it straight away rather than saving a preference, so nothing is left pointing at a monitor you have unplugged.
               </p>
             </div>
             <div class="content-block">
