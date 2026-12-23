@@ -33,7 +33,7 @@ Each app appears in up to four places, and all of them have to agree:
 
 1. `apps.html` - the full section: icon, status and platform badges, description, "What it does", "What we built", store links, and screenshots.
 2. `index.html` - flagship cards for the lead products, and the "Also built and shipped" line.
-3. `support.html` - the app-support pointer list near the top, plus a question-and-answer section per app. FHShot and FHDarts use this page as their App Store support URL.
+3. `support.html` - the app-support pointer list near the top, plus a question-and-answer section per app. Crosshair and FHDarts use this page as their App Store support URL.
 4. `privacy.html` - a `content-block` per app with an `id` (for example `#fhshot`), so an app's store listing can deep-link to its own section. LetterNook uses this page as its App Store privacy URL.
 
 ### Image spec
