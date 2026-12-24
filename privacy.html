@@ -121,15 +121,17 @@
             <div class="content-block" id="fhwebcheck">
               <h2>FHWebCheck</h2>
               <p>
-                FHWebCheck stores website URLs entered by the user locally on the device to provide the app's functionality.
-                The app is intended to operate without sending that user-managed monitoring list to company-operated servers,
-                which helps keep the product lightweight and privacy-conscious by default.
+                FHWebCheck keeps the websites a user adds, and the history of their checks, on the device only. There is no account and no FH Development Studio server.
+                To check a site, the device contacts that website directly; nothing about the list or the results is sent to FH Development Studio or anyone else.
+                Status alerts are local notifications generated on the device.
               </p>
             </div>
             <div class="content-block" id="fhcams">
               <h2>FHCams</h2>
               <p>
-                FHCams is designed to present camera feeds through a cleaner interface while working with a range of camera makes, models, and installation ages.
+                FHCams shows camera feeds from many camera makes, models, and installation ages in one interface. There is no account and no FH Development Studio server.
+                The cameras and properties a user adds are stored on the device, and camera addresses that contain a login are kept in the iPhone's Keychain. The app connects directly to those cameras, which is why it asks for local network access; the feeds are not routed through or sent to FH Development Studio.
+                A backup the user exports from the app contains the camera addresses and their logins, so it should be kept private.
                 Support requests may include camera names, property labels, screenshots, app settings, and device context when a user chooses to share that information for troubleshooting.
                 That information is used only to investigate the issue, improve product quality, or respond to the request.
               </p>
@@ -137,7 +139,7 @@
             <div class="content-block" id="fhbuildingsearch">
               <h2>FHBuildingSearch</h2>
               <p>
-                FHBuildingSearch helps people search commercial and industrial property in Wisconsin, and keeps its own privacy policy at <a href="https://fhbuildingsearch.fhdevelopmentstudio.com/privacy">fhbuildingsearch.fhdevelopmentstudio.com/privacy</a>, which is the policy its store listing points to.
+                FHBuildingSearch helps people search commercial and industrial property in Wisconsin, and keeps its own privacy policy at <a href="https://fhbuildingsearch.fhdevelopmentstudio.com/privacy">fhbuildingsearch.fhdevelopmentstudio.com/privacy</a>, which is the policy its App Store listing points to.
                 In short: signing in with Apple stores the identifier Apple provides, along with the name and email the user chooses to share on first sign-in, so favorites, saved searches, alerts, and the off-market watchlist can sync across that user's devices.
                 Turning on push alerts stores a device token used only to deliver those notifications, and turning on Drive-by alerts uses the device's location to notify the user when they are near a property they saved.
                 Location is not shared with third parties or used for advertising, and no data is sold.
@@ -148,8 +150,9 @@
             <div class="content-block" id="fhnetworkmap">
               <h2>FHNetworkMap</h2>
               <p>
-                FHNetworkMap is designed to help users discover, organize, and review devices on their local network.
-                Device names, local IP addresses, vendor labels, groups, alert preferences, and map settings may be stored on the device so the app can render the network map, device list, and related controls.
+                FHNetworkMap discovers, organizes, and maps the devices on the user's local network. The scan runs on the device, and there is no account and no FH Development Studio server.
+                Device names, local IP addresses, vendor labels, groups, photos, alert preferences, and map settings are stored on the device and synced across the user's own devices through their iCloud account. FH Development Studio cannot see that data.
+                The camera and photo library are used only when the user chooses to take or attach a photo of a device, or to save one, and new-device alerts are local notifications.
                 If a user requests support, they may choose to share screenshots, exported JSON data, device labels, local network details, or settings context for troubleshooting.
                 That information is used only to investigate the issue, respond to the request, or improve product quality.
               </p>
@@ -279,7 +282,7 @@
             <div class="content-block">
               <h2>Third-Party Services</h2>
               <p>
-                This varies by product, so check the section for the app you are using. The utility apps — FHWebCheck, FHCams, FHNetworkMap, Crosshair, FHDarts, LetterNook, and ClueNook — use no third-party services at all; FHDarts, LetterNook, and ClueNook sync through the user's own iCloud account, and LetterNook and ClueNook post optional leaderboard scores and achievements to the player's own Game Center account. Both are Apple services tied to the user's own Apple account, not third parties FH Development Studio sends data to. The exceptions are the LetterNook website, which is hosted by GitHub Pages and loads a typeface from Google Fonts on some pages, and the GitHub Pages page that ClueNook's race links open, as their sections above describe; neither app uses these services itself.
+                This varies by product, so check the section for the app you are using. The utility apps — FHWebCheck, FHCams, FHNetworkMap, Crosshair, FHDarts, LetterNook, and ClueNook — use no third-party services at all; FHNetworkMap, FHDarts, LetterNook, and ClueNook sync through the user's own iCloud account, and LetterNook and ClueNook post optional leaderboard scores and achievements to the player's own Game Center account. Both are Apple services tied to the user's own Apple account, not third parties FH Development Studio sends data to. The exceptions are the LetterNook website, which is hosted by GitHub Pages and loads a typeface from Google Fonts on some pages, and the GitHub Pages page that ClueNook's race links open, as their sections above describe; neither app uses these services itself.
                 Mydeas, BarCrawl, TableHop, CleanRecord.co, FHBuildingSearch, Midwest Operations, and Hospitality Intelligence Radar do use outside companies, named in their sections above, for things like billing, sign-in, push notifications, email delivery, maps, AI features, public-data lookups, and error reporting. BarCrawl also shows ads, targeted on a coarse resolved area rather than precise location.
                 No FH Development Studio product sells personal information or shares it with data brokers. If a product adds an outside service, this policy and that product's own policy should be updated to say what data is involved and why.
               </p>
@@ -313,7 +316,7 @@
               <h2>User Control</h2>
               <p>
                 What a user can do depends on how the product stores data, so check the section for the app you are using.
-                In the apps with no account — FHWebCheck, FHCams, FHNetworkMap, Crosshair, FHDarts, LetterNook, and ClueNook — the data lives on the device, can be edited or removed inside the app, and is removed when the app is deleted, subject to device behavior, operating system settings, and backup configuration. ClueNook has no in-app control for clearing its history; deleting the app removes the copy on the device. The exception is messages sent through LetterNook's optional messaging, which stay until they are removed.
+                In the apps with no account — FHWebCheck, FHCams, FHNetworkMap, Crosshair, FHDarts, LetterNook, and ClueNook — the data lives on the device, can be edited or removed inside the app, and is removed when the app is deleted, subject to device behavior, operating system settings, and backup configuration. For the apps that sync through iCloud, the synced copy stays in the user's iCloud account until it is removed there. ClueNook has no in-app control for clearing its history; deleting the app removes the copy on the device. The exception is messages sent through LetterNook's optional messaging, which stay until they are removed.
                 FHDarts, LetterNook, and ClueNook also sync to the user's own iCloud account: all three keep their game history in a private iCloud database, and LetterNook and ClueNook sync their settings through iCloud's key-value storage, as LetterNook also does with its daily-puzzle progress, so those come back after a reinstall. LetterNook's messages are the exception: they use a database the company operates. The private iCloud copy belongs to the user's Apple account, not to FH Development Studio; signing out of iCloud or turning iCloud off for the app stops syncing, and the iCloud copy is managed through the user's own Apple account settings.
                 In the apps with an account — Mydeas, BarCrawl, TableHop, FHBuildingSearch, and CleanRecord.co — a user can update their profile, export or request a copy of their data where the product offers it, and delete the account from inside the app or the website. Deleting the account removes the records tied to it, and each product's own policy sets out exactly what is removed and how long a request takes.
               </p>
@@ -349,7 +352,7 @@
             </div>
             <div class="content-block">
               <h2>Last Updated</h2>
-              <p>December 16, 2026</p>
+              <p>December 24, 2026</p>
             </div>
           </div>
         </div>
