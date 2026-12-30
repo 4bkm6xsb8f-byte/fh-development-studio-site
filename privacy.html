@@ -91,8 +91,9 @@
               <h2>Information You Share With Us</h2>
               <p>
                 If you contact FH Development Studio by email or through the inquiry form, we may receive the information you choose to include,
-                such as your name, email address, company name, project details, screenshots, device context, and support notes.
+                such as your name, email address, company name, project details, budget range, timing, screenshots, device context, and support notes.
                 That information is used only to respond to your inquiry, provide support, or evaluate a potential engagement.
+                Staff who agree to text message alerts on our <a href="sms-consent.html">SMS consent page</a> also give a mobile number and, if they choose, a role. We keep those with the wording they agreed to and the date and time, as a record of their consent.
               </p>
             </div>
             <div class="content-block">
@@ -130,7 +131,7 @@
               <h2>FHCams</h2>
               <p>
                 FHCams shows camera feeds from many camera makes, models, and installation ages in one interface. There is no account and no FH Development Studio server.
-                The cameras and properties a user adds are stored on the device, and camera addresses that contain a login are kept in the iPhone's Keychain. The app connects directly to those cameras, which is why it asks for local network access; the feeds are not routed through or sent to FH Development Studio.
+                The cameras and properties a user adds, including any login contained in a camera address, are stored on the device. The app connects directly to those cameras, which is why it asks for local network access; the feeds are not routed through or sent to FH Development Studio.
                 A backup the user exports from the app contains the camera addresses and their logins, so it should be kept private.
                 Support requests may include camera names, property labels, screenshots, app settings, and device context when a user chooses to share that information for troubleshooting.
                 That information is used only to investigate the issue, improve product quality, or respond to the request.
@@ -144,6 +145,7 @@
                 Turning on push alerts stores a device token used only to deliver those notifications, and turning on Drive-by alerts uses the device's location to notify the user when they are near a property they saved.
                 Location is not shared with third parties or used for advertising, and no data is sold.
                 Other companies process data on FHBuildingSearch's behalf: Anthropic, whose service writes the plain-language property summaries from the details of the property being summarized, Apple for sign-in and push notifications, Cloudflare and Amazon Web Services for hosting, delivery, and alert email, and FEMA, the U.S. Department of Housing and Urban Development, and the U.S. Census Bureau, which receive the coordinates of the map area being viewed to return flood zone, opportunity-zone status, census tract, and neighborhood income. Anthropic receives only the details of the property being summarized, and the agencies receive only those map coordinates: saved searches, favorites, and Drive-by location history are not sent to any of them.
+                Searching the map sends the location being searched to our server to find nearby listings. Messaging a listing stores the message with the name and email address given, and accepting a listing's NDA records the time and the IP address it was accepted from.
                 A user can permanently delete their account and its data at any time from Settings, Account, Delete Account inside the app.
               </p>
             </div>
@@ -184,8 +186,8 @@
               <p>
                 Mydeas is a note-taking app and web service that requires an account. Creating one with an email address stores that address, a display name, and a hashed password; signing in with Apple or Google instead stores a provider identifier and, when the provider supplies them, a name and email address.
                 The service stores what the user puts into it: notes, notebooks, tags, comments, tasks, attachments such as photos, videos, audio files, and PDFs, an optional profile photo, files imported from Evernote or Notion, and the text of any feedback sent from inside the app.
-                Mydeas collects no product-usage analytics, carries no advertising or advertising identifier, and does not ask for location. Since September 24, 2026 it sends crash and error reports to Sentry; those reports carry no user identity, no IP address, no screenshots, and no session replay.
-                Other companies process data on Mydeas's behalf in specific places: Stripe for billing on the web, AWS Textract to read text out of attached images when the account's own scan-text setting is turned on (off by default for accounts created since September 24, 2026), Anthropic for AI actions, which run only when the user turns them on and send only the text of the note being acted on, Apple and Google for sign-in, Google for writing task reminders into a user's own Google Calendar, which happens only for users who connect that calendar, and Sentry for error reports.
+                Mydeas uses no third-party analytics. Its own server records a small, fixed set of product milestones against the account, such as creating a first note, finishing an import, the days the account is active, a first share, and starting a subscription; these contain no note content. It carries no advertising or advertising identifier, and does not ask for location. Since September 24, 2026 it sends crash and error reports to Sentry; those reports carry no user identity, no IP address, no screenshots, and no session replay.
+                Other companies process data on Mydeas's behalf in specific places: Stripe for billing on the web, AWS Textract to read text out of attached images when the account's own scan-text setting is turned on (off by default for accounts created since September 24, 2026), Anthropic for AI actions, which run only when the user turns them on and send only the text of the note being acted on, Apple and Google for sign-in, Google for writing task reminders into a user's own Google Calendar, which happens only for users who connect that calendar, Slack for users who connect it, Expo for updates to the phone app, which receives the IP address, platform, app version, and a random installation identifier, Amazon Web Services for hosting and email, Cloudflare for delivery, and Sentry for error reports.
                 Notes are stored on servers FH Development Studio operates, and the app keeps a local copy on the device so notes work offline; the note content in that local copy is encrypted on the device. The web app also stores a copy of the application itself on the device so it can open and be used without a connection. There is a Mac desktop app, available on the Mac App Store under the same listing and as a direct download from mydeasapp.com; the direct download checks mydeasapp.com for a newer version. Data is encrypted in transit. Note content is not end-to-end encrypted: it is stored in a form the service can read so that sync, search, sharing, and version history work, which means a small number of people operating the servers could technically access it.
                 A user can delete their account from the app or the website, export any single note as Markdown or HTML, and export the whole account as a ZIP file containing every note, its attachments, and a manifest.
                 The detailed policy for Mydeas is at <a href="https://www.mydeasapp.com/privacy">www.mydeasapp.com/privacy</a>; read that one for the full account of how Mydeas handles data.
@@ -196,13 +198,13 @@
               <p>
                 BarCrawl is a bar discovery and review app that requires an account. An account stores an email address, a display name, a date of birth, and sign-in credentials, or a provider identifier when the user signs in with Apple or Google; a profile photo is optional. The date of birth exists to enforce a 21-and-over age gate.
                 The app uses device location while it is in use to show nearby bars. Raw coordinates are never stored. Only a coarse resolved area, such as a city or metro, is kept, and only with consent through a "Remember my area" setting in the app; turning that setting off deletes the stored area.
-                BarCrawl stores content the user creates: ratings, reviews, photos, video uploaded with a Feed post, direct messages, friend activity, and bar survey responses. Every uploaded photo is re-encoded before storage, which removes the metadata a camera writes into the file, including GPS coordinates.
+                BarCrawl stores content the user creates: ratings, reviews, photos, video uploaded with a Feed post, direct messages, friend activity, bar survey responses, favorite bars, and planned crawl routes. A route is private until its owner shares it; anyone with the shared link can then see it. Every uploaded photo is re-encoded before storage, which removes the metadata a camera writes into the file, including GPS coordinates.
                 The service also records device and push notification identifiers, and keeps its own record of screen views, sessions, sign-ups, sign-ins, account deletions, and security events, tied to the account while the user is signed in. Those records are not used to build advertising profiles and are not sold.
                 BarCrawl shows ads from bars and other advertisers. Ads are targeted on the resolved area only, never on precise location, and each campaign is capped at a set number of views per person per day. An ad click is stored with the account identifier for up to 90 days.
                 Other companies process data on BarCrawl's behalf: Google Maps and Google Places for maps and bar information, Apple and Google for sign-in, Firebase Cloud Messaging for push notifications, Resend for transactional email, Stripe for payments on bar, business, and entertainer subscriptions only (bands and DJs pay for a profile; people who simply use the app to find bars never pay), Branch for referral links and install attribution, Sentry for error monitoring, and Cloudflare for delivering the website and API.
                 Sports schedules shown in the Feed and the events calendar are built from ESPN data about the games themselves; nothing about the person reading them is sent to get those times.
                 Data is stored on servers FH Development Studio operates. A user can delete their account from Settings in the app, and can request a copy of their data as a JSON file; verified requests are answered within 45 days.
-                The detailed policy for BarCrawl is at <a href="https://app.gobarcrawl.com/privacy">app.gobarcrawl.com/privacy</a>, and that policy was updated effective October 20, 2026.
+                The detailed policy for BarCrawl is at <a href="https://app.gobarcrawl.com/privacy">app.gobarcrawl.com/privacy</a>.
               </p>
             </div>
             <div class="content-block" id="fhwordguess">
@@ -243,7 +245,7 @@
                 TableHop stores content the user creates: ratings, reviews, photos, direct messages, friend requests and connections, and survey responses. Every uploaded photo is re-encoded before storage, which removes the metadata a camera writes into the file, including GPS coordinates.
                 The service records device and push notification identifiers, and keeps its own record of screen views, sessions, sign-ups, sign-ins, account deletions, and security events, tied to the account while the user is signed in. It uses no third-party analytics, advertising pixels, or cross-site tracking. Ads in the app are targeted on the resolved area only, and an ad click is stored with the account identifier for up to 90 days.
                 Other companies process data on TableHop's behalf, and the two apps differ. The iPhone app draws its map with Apple Maps and sends notifications through Apple's push service, and it carries no attribution or analytics kit at all. The Android app uses the Google Maps kit and Firebase Cloud Messaging, and still contains the Branch library, which is never started and sends nothing. Both apps rely on Google Places, called from our servers, for restaurant information; Apple and Google for sign-in; Resend for email; Stripe for payments on restaurant and business subscriptions only, never for individual app users; Sentry for error monitoring on the servers, not in the app; and Cloudflare and Amazon Web Services for hosting and delivery. On the iPhone, tapping Add to Calendar asks iOS for permission to add that one event; TableHop cannot read the calendar, and nothing from it is sent back. Where a restaurant has no owner on TableHop, its page may show events from public ticketing services such as Ticketmaster and SeatGeek, credited and linked to the source.
-                Data is stored on servers FH Development Studio operates. A user can delete their account and request a copy of their data from inside the app.
+                Data is stored on servers FH Development Studio operates. A user can delete their account from inside the app, and can request a copy of their data by emailing <a href="mailto:support@gotablehop.com">support@gotablehop.com</a>.
                 The detailed policy for TableHop is at <a href="https://app.gotablehop.com/privacy">app.gotablehop.com/privacy</a>.
               </p>
             </div>
@@ -253,7 +255,7 @@
                 CleanRecord.co is a privacy service operated by CleanRecord.co, LLC. It asks people-search sites and data brokers to remove a customer's listing, so by design it handles the details those sites hold: full name, other names a person is listed under, street address, birth year rather than a full date of birth, an optional phone number, and any additional email addresses. An account stores an email address and a hashed password.
                 Because a removal request has to be authorized, the service also stores the exact wording the customer agreed to, the name they typed, the date, their IP address, and their browser details. That permission can be read, downloaded, and withdrawn at any time.
                 A removal letter carries only the name, other names, current address, and birth year, along with the signed permission. Passwords, payment details, phone numbers, and IP addresses are never sent to a site. Replies come back to CleanRecord rather than to the customer's own inbox.
-                Other companies process data on the service's behalf: Stripe for payments, where card numbers never reach CleanRecord; Resend for email, including the letters themselves; Cloudflare and Amazon Web Services for hosting and delivery; and XposedOrNot for the free breach lookup. There is no third-party analytics, no advertising, and no tracking across other sites.
+                Other companies process data on the service's behalf: Stripe for payments, where card numbers never reach CleanRecord; Resend for email, including the letters themselves; Cloudflare and Amazon Web Services for hosting and delivery; and XposedOrNot for the free breach lookup. When someone runs the free name scan, our server searches DuckDuckGo and Bing for the name, with the city, state, and age if given, and looks up the name alone on several people-search sites. There is no third-party analytics, no advertising, and no tracking across other sites.
                 Data is stored on servers the company operates. Retention periods are set in one place in the code, enforced by a scheduled sweep, and printed in the published policy, so the policy and the system cannot drift apart. A customer can ask for their account and its records to be erased; two things cannot be undone, and the policy says so plainly: letters already sent are with the sites, and Stripe keeps its own payment records.
                 The detailed policy for CleanRecord.co is at <a href="https://cleanrecord.co/privacy">cleanrecord.co/privacy</a>.
               </p>
@@ -272,10 +274,10 @@
               <h2>Hospitality Intelligence Radar</h2>
               <p>
                 Hospitality Intelligence Radar is a private business tool operated by FH Development Studio, LLC. It has no public sign-up; an invited list of people may sign in with Google, Apple, or a local account.
-                For those users it stores the email address and name they sign in with, their role, and a log of sign-ins and of actions taken inside the tool so the work can be audited. Those usage records are deleted after 180 days. The tool uses no third-party analytics and shows no advertising, and it does not use location, contacts, photos, or an advertising identifier.
+                For those users it stores the email address and name they sign in with, their role, and a log of sign-ins and of actions taken inside the tool so the work can be audited. It also logs sign-in attempts with the email address, IP address, and browser or device type. Sign-ins and sign-in attempts are deleted after one year and records of which screens are opened after 180 days; the log of actions is kept for auditing. The website uses Cloudflare Web Analytics, which sets no cookies; the iPhone app does not. The tool shows no advertising, and it does not use location, contacts, photos, or an advertising identifier.
                 The subject matter of the tool is business information about hotel companies and the people who run them: names, job titles, business email addresses, and the public pages that information was read from. Each value is stored alongside its source. The tool is used for research and for preparing lists; it does not send messages. Anyone listed can ask to be removed or suppressed, and a suppression is permanent.
                 Other companies process data on the tool's behalf: Anthropic, whose service reads fetched public pages and proposes findings that are then re-checked against the source; Apple for push notifications and sign-in; Google for sign-in; and Cloudflare and Amazon Web Services for hosting and delivery.
-                Data is held on a server in the United States and in encrypted backups of that server. The iPhone app stores a sign-in token in the device keychain and nothing else, and push notifications carry a count and a change, never a person's name.
+                Data is held on a server in the United States and in nightly backups kept on that server. The iPhone app stores a sign-in token in the device keychain. If the user allows notifications, the server keeps the device's push token, linked to the account, and push notifications carry a count and a change, never a person's name.
                 The detailed policy for this tool is at <a href="https://hospitalityintelligenceradar.com/privacy.html">hospitalityintelligenceradar.com/privacy.html</a>.
               </p>
             </div>
@@ -292,7 +294,9 @@
               <p>
                 Like most websites, basic technical information such as browser type, device type, referrer details,
                 or server request data may be processed by the hosting platform or infrastructure providers to keep the site available and secure.
-                FH Development Studio may also record page-view events and form submissions needed to understand demand, route inquiries, and improve support response quality.
+                Each time a page loads, this site sends our own server the page address and title, the page that linked to it, and the browser's user-agent string. We store those records to understand which pages are used, and we do not store an IP address with them.
+                The site also uses Cloudflare Web Analytics, which reports page views, load times, the page address and referrer, and the browser and country to Cloudflare. It sets no cookies.
+                Forms submitted here are stored so we can route inquiries and respond to them.
                 FH Development Studio does not use this site as a vehicle for invasive tracking, advertising-based profiling,
                 or unnecessary background collection.
               </p>
@@ -352,7 +356,7 @@
             </div>
             <div class="content-block">
               <h2>Last Updated</h2>
-              <p>December 24, 2026</p>
+              <p>December 30, 2026</p>
             </div>
           </div>
         </div>

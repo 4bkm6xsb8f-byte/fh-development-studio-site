@@ -237,7 +237,7 @@ function buildInquiryPayload(form) {
 }
 
 const SMS_CONSENT_STATEMENT =
-  "I agree to receive text message alerts from FH Development Studio at the mobile number I entered. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, or HELP for help.";
+  "I agree to receive text message alerts from FH Development Studio at the mobile number I entered above. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, or HELP for help. Consent is not a condition of any purchase.";
 
 function buildSmsConsentPayload(form) {
   const data = new FormData(form);
