@@ -1368,21 +1368,24 @@
           </header>
           <div class="product-body">
             <div class="app-copy">
-              <p>FHWebCheck keeps an eye on the websites you care about from your iPhone. A focused list shows each site's status and when it was last checked, and a detail screen explains the result behind it. It checks when you open the app and in the background as iOS allows, and it can notify you when a site goes down or comes back. Everything stays on your phone; there is no account or server.</p>
+              <p>FHWebCheck keeps an eye on the websites you care about from your iPhone. A focused list shows each site's status and when it was last checked, and a detail screen explains the result, including how long the site took to respond. It checks when you open the app and in the background as iOS allows, and it can notify you when a site goes down or comes back. Everything stays on your phone; there is no account or server.</p>
               <h3 class="product-subhead">What it does</h3>
               <ul class="about-list" aria-label="FHWebCheck features">
-                <li><span class="check" aria-hidden="true"></span><span><strong>See everything at a glance:</strong> monitored sites, last check time, and whether each is online or offline.</span></li>
-                <li><span class="check" aria-hidden="true"></span><span><strong>Act quickly:</strong> open details, run a fresh check, review history, copy the URL, edit the entry, or open the site in Safari.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>See everything at a glance:</strong> monitored sites, last check time, and whether each is online, returning an error, or offline. The app icon badge shows how many are offline.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Act quickly:</strong> open details, run a fresh check, review history, copy the URL, edit the entry, or open the site in Safari. Or ask Siri to "check all sites in FHWebCheck."</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Spot a slow site:</strong> see the response time of the latest check, and compare it with recent checks in the site's history.</span></li>
                 <li><span class="check" aria-hidden="true"></span><span><strong>Stay organized:</strong> group sites, set priority, pause a site, and choose how often each is checked.</span></li>
-                <li><span class="check" aria-hidden="true"></span><span><strong>Get told when it matters:</strong> notifications when a site goes down or comes back, set per site.</span></li>
-                <li><span class="check" aria-hidden="true"></span><span><strong>Move your list:</strong> add sites one at a time or paste a batch, and import or export your list as a file.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Get told when it matters:</strong> notifications when a site goes down, starts returning errors, or comes back, set per site.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Move your list:</strong> add sites one at a time or paste a batch, back up and restore your list as a file, or export a CSV for a spreadsheet.</span></li>
               </ul>
             </div>
             <div class="product-build">
               <h3 class="product-subhead">What we built</h3>
               <ul class="build-list">
                 <li>A native SwiftUI app that stores sites and check history on the device.</li>
-                <li>Status checks that read the website's response and sort it into online or offline.</li>
+                <li>Status checks that read the website's response, time it, and sort it into online, warning, or offline.</li>
+                <li>Checks that recognize when the iPhone itself has no connection, so a lost signal isn't recorded as an outage.</li>
+                <li>A Siri shortcut, built with Apple's App Intents, that checks every active site at once.</li>
                 <li>Background checks that work within iOS's rules for background activity.</li>
                 <li>Local notifications with per-site settings, so alerts need no server.</li>
                 <li>Automated tests for URL handling, monitoring, notifications, and stored data.</li>

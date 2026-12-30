@@ -1071,8 +1071,15 @@
             <div class="content-block">
               <h2>What appears in website details?</h2>
               <p>
-                The detail screen shows the current status, last check time, freshness, monitoring mode, notification preference,
+                The detail screen shows the current status, last check time, response time, freshness, monitoring mode, notification preference,
                 and the exact message returned by the latest result so users can understand the status before deciding what to do next.
+              </p>
+            </div>
+            <div class="content-block">
+              <h2>What does a Warning status mean?</h2>
+              <p>
+                The website answered, but with an error in the 400 range, such as "page not found" or "access denied."
+                The server is reachable, but the address may be wrong, or the site may be refusing the request.
               </p>
             </div>
             <div class="content-block">
@@ -1080,6 +1087,20 @@
               <p>
                 Temporary hosting issues, DNS problems, SSL errors, or short outages can all affect availability checks.
                 If the issue appears briefly, try checking again after a short delay to confirm whether it was temporary.
+              </p>
+            </div>
+            <div class="content-block">
+              <h2>What does the number on the app icon mean?</h2>
+              <p>
+                It is the number of sites that were offline at their latest check. Sites with a warning are not counted.
+                If no number appears, make sure badges are turned on for FHWebCheck in iPhone Settings.
+              </p>
+            </div>
+            <div class="content-block">
+              <h2>Can I export my sites?</h2>
+              <p>
+                Yes, from Settings. The JSON backup includes your sites and recent check history, and can be imported again later.
+                The CSV lists each site's current status for use in a spreadsheet, but cannot be imported.
               </p>
             </div>
             <div class="content-block">
