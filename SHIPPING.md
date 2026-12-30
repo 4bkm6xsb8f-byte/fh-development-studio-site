@@ -19,7 +19,7 @@ Live version when the check ran: `a00a328`, built by GitHub Pages on 2026-12-29 
 | Forms | Partly checked | `a00a328` | 2026-12-30 19:19 | The intake API answers the site's preflight, and page-view events return 200. No test form was submitted |
 | Links | Pass | `a00a328` | 2026-12-30 19:17 | All internal and external links return 200 |
 | Copy against the app stores | Fixed | fixes branch | 2026-12-30 | See the changes below |
-| Screenshots | Needs attention | - | 2026-12-30 | See the open items below |
+| Screenshots | Fixed | fixes branch | 2026-12-30 | Eight images replaced or repaired; see below |
 | SEO and metadata | Pass | - | 2026-12-30 | Titles, descriptions, canonicals, Open Graph tags, and sitemap present on every indexable page |
 | Legal pages | Fixed | fixes branch | 2026-12-30 | Privacy policy brought in line with each product's published policy |
 
@@ -27,13 +27,14 @@ Live version when the check ran: `a00a328`, built by GitHub Pages on 2026-12-29 
 
 - `privacy.html`: updated the FHCams, FHBuildingSearch, Mydeas, BarCrawl, TableHop, CleanRecord.co, and Hospitality Intelligence Radar sections; described this website's own page-view records, Cloudflare Web Analytics, and SMS consent records.
 - `apps.html`: added iPad to BarCrawl, TableHop, FHCams, FHNetworkMap, and FHBuildingSearch; described FHCams and FHWebCheck as the released versions work; completed the FHDarts game list; corrected LetterNook's former name; matched captions and alt text to their screenshots.
+- Screenshots: all four TableHop images now show the current iPhone app; both CleanRecord.co images are fresh captures of the live pages; the header label on two FHWebCheck images is readable again.
 - `site.js`: the stored SMS consent wording now matches the wording on the page exactly.
 - `support.html`, `index.html`, `services.html`, `brand-standards.html`, `README.md`: corrected the list of apps answered on the support page, missing footer links, a missing skip link, and typos.
 
 ### Open items
 
 - FHJobSearch is on the App Store but not on this site.
-- Screenshots to retake: TableHop's map (the iPhone app now uses Apple Maps), CleanRecord.co's agency and site-register views (British spelling), FHWebCheck 1 and 2 (unreadable label), and Midwest's dashboard and route views (setup text and a raw status value).
+- Midwest's route view shows the raw status `In_Progress`, as the released iPhone version (1.2) does. The label is fixed in the app's code, so retake the screenshot when that version ships. The office dashboard view also shows the Gmail setup prompt; retake it from a demo account with an inbox connected.
 - When the next FHCams or FHWebCheck version is released, add its new features to `apps.html` and `privacy.html`.
 - FHNetworkMap's Home Screen widget, per-network maps, and photo sync could not be confirmed against the App Store version.
 
