@@ -29,10 +29,10 @@ Live version when the check ran: `a00a328`, built by GitHub Pages on 2026-12-29 
 - `apps.html`: added iPad to BarCrawl, TableHop, FHCams, FHNetworkMap, and FHBuildingSearch; described FHCams and FHWebCheck as the released versions work; completed the FHDarts game list; corrected LetterNook's former name; matched captions and alt text to their screenshots.
 - `site.js`: the stored SMS consent wording now matches the wording on the page exactly.
 - `support.html`, `index.html`, `services.html`, `brand-standards.html`, `README.md`: corrected the list of apps answered on the support page, missing footer links, a missing skip link, and typos.
+- `apps.html`, `index.html`, `support.html`, `privacy.html`: added FHJobSearch 1.0, which was on the App Store but missing from this site, with its icon and four screenshots of made-up jobs. This follow-up goes live when the `claude/add-fhjobsearch` branch is merged.
 
 ### Open items
 
-- FHJobSearch is on the App Store but not on this site.
 - Screenshots to retake: TableHop's map (the iPhone app now uses Apple Maps), CleanRecord.co's agency and site-register views (British spelling), FHWebCheck 1 and 2 (unreadable label), and Midwest's dashboard and route views (setup text and a raw status value).
 - When the next FHCams or FHWebCheck version is released, add its new features to `apps.html` and `privacy.html`.
 - FHNetworkMap's Home Screen widget, per-network maps, and photo sync could not be confirmed against the App Store version.

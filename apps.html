@@ -168,6 +168,22 @@
                 "position": 8,
                 "item": {
                   "@type": "SoftwareApplication",
+                  "@id": "https://www.fhdevelopmentstudio.com/apps.html#fhjobsearch",
+                  "name": "FHJobSearch",
+                  "operatingSystem": "iOS, iPadOS",
+                  "applicationCategory": "BusinessApplication",
+                  "url": "https://apps.apple.com/us/app/fhjobsearch/id6783044727",
+                  "image": "https://www.fhdevelopmentstudio.com/assets/apps/fhjobsearch-icon.png",
+                  "author": {
+                    "@id": "https://www.fhdevelopmentstudio.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "SoftwareApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#fhwebcheck",
                   "name": "FHWebCheck",
                   "operatingSystem": "iOS",
@@ -181,7 +197,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 9,
+                "position": 10,
                 "item": {
                   "@type": "SoftwareApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#fhcams",
@@ -197,7 +213,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 10,
+                "position": 11,
                 "item": {
                   "@type": "SoftwareApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#fhnetworkmap",
@@ -213,7 +229,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 11,
+                "position": 12,
                 "item": {
                   "@type": "WebApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#cleanrecord",
@@ -229,7 +245,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 12,
+                "position": 13,
                 "item": {
                   "@type": "MobileApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#fhbuildingsearch",
@@ -245,7 +261,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 13,
+                "position": 14,
                 "item": {
                   "@type": "SoftwareApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#hospitality-intelligence-radar",
@@ -261,7 +277,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 14,
+                "position": 15,
                 "item": {
                   "@type": "SoftwareApplication",
                   "@id": "https://www.fhdevelopmentstudio.com/apps.html#midwest-operations",
@@ -332,6 +348,7 @@
             <a href="#cluenook">ClueNook</a>
             <a href="#fhshot">Crosshair</a>
             <a href="#fhdarts">FHDarts</a>
+            <a href="#fhjobsearch">FHJobSearch</a>
           </div>
           <div class="jump-nav-group">
             <span class="jump-nav-label">Tools for property and network owners</span>
@@ -1245,7 +1262,89 @@
       </div>
     </section>
 
-    <section class="section product-section" id="fhwebcheck" aria-labelledby="fhwebcheck-title">
+    <section class="section product-section" id="fhjobsearch" aria-labelledby="fhjobsearch-title">
+      <div class="container">
+        <article class="card apps-card product-card">
+          <header class="product-head">
+            <picture>
+              <source srcset="assets/apps/fhjobsearch-icon.webp" type="image/webp">
+              <img class="product-icon" src="assets/apps/fhjobsearch-icon.png" alt="" width="96" height="96">
+            </picture>
+            <div>
+              <span class="eyebrow product-eyebrow">Job search and tracker</span>
+              <h2 class="product-name" id="fhjobsearch-title">FHJobSearch</h2>
+              <p class="product-tagline">Job matches, scored for you.</p>
+              <ul class="badge-row" aria-label="Status and platforms">
+                <li class="badge badge-live">Live on the App Store</li>
+                <li class="badge">iPhone</li>
+                <li class="badge">iPad</li>
+              </ul>
+            </div>
+          </header>
+          <div class="product-body">
+            <div class="app-copy">
+              <p>FHJobSearch watches company career boards so you don't have to keep checking them. You describe the roles you want, and it scores each new posting against that description and puts the best fits at the top of one feed. When a role looks right, you save it, apply on the employer's own site, and follow it through to an offer in the same app. It's free, with no ads.</p>
+              <h3 class="product-subhead">What it does</h3>
+              <ul class="about-list" aria-label="FHJobSearch features">
+                <li><span class="check" aria-hidden="true"></span><span><strong>Score every posting:</strong> a match score built from your target titles, must-have and nice-to-have skills, location, remote preference, seniority, and salary floor.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Show the reasons:</strong> the keywords a role hit, what it is missing, and any red flags, next to the salary, the location, and how fresh the posting is.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Run several searches:</strong> keep different roles or cities in separate searches, set the score a job has to clear, and pause a search anytime.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Choose the companies:</strong> add the ones you want to a watchlist and mute the ones you don't.</span></li>
+                <li><span class="check" aria-hidden="true"></span><span><strong>Track applications:</strong> move a role from Saved to Applied, Interviewing, and Offer, with notes, tags, contacts, a reminder date, and the résumé version you sent.</span></li>
+              </ul>
+            </div>
+            <div class="product-build">
+              <h3 class="product-subhead">What we built</h3>
+              <ul class="build-list">
+                <li>A native SwiftUI app for iPhone and iPad, with light and dark appearances.</li>
+                <li>A cloud service that scans employer career pages and public job data on a schedule and turns many formats into one.</li>
+                <li>A scoring engine that keeps its reasons, so the app can explain each match.</li>
+                <li>Sign in with Apple, with searches, saved jobs, and notes kept in the user's account.</li>
+                <li>Account deletion from inside the app, plus the app's own support, privacy, and terms pages.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-links">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/fhjobsearch/id6783044727">Download on the App Store</a>
+            <a class="btn btn-secondary btn-secondary-dark" href="https://fhjobsearch.fhdevelopmentstudio.com/support">Support</a>
+            <a class="btn btn-secondary btn-secondary-dark" href="https://fhjobsearch.fhdevelopmentstudio.com/privacy">Privacy Policy</a>
+          </div>
+          <p class="product-note">Requires iOS 17 or iPadOS 17 or later. The companies and jobs in these screenshots are made up.</p>
+          <div class="product-shots" aria-label="FHJobSearch screenshots">
+            <figure class="app-shot">
+              <picture>
+                <source srcset="assets/apps/fhjobsearch-1-matches.webp" type="image/webp">
+                <img src="assets/apps/fhjobsearch-1-matches.png" alt="FHJobSearch matches feed for a remote senior iOS engineer search, listing jobs with match scores from 96 to 89 percent, salaries, and matched skills." loading="lazy" width="600" height="1304">
+              </picture>
+              <figcaption><strong>Matches</strong> The best fits first, with the skills they matched.</figcaption>
+            </figure>
+            <figure class="app-shot">
+              <picture>
+                <source srcset="assets/apps/fhjobsearch-2-match-score.webp" type="image/webp">
+                <img src="assets/apps/fhjobsearch-2-match-score.png" alt="FHJobSearch job detail screen showing a 96 percent match, the keywords that line up, and a salary range above the user's floor." loading="lazy" width="600" height="1304">
+              </picture>
+              <figcaption><strong>Match score</strong> Why a role fits, and how the pay compares to your floor.</figcaption>
+            </figure>
+            <figure class="app-shot">
+              <picture>
+                <source srcset="assets/apps/fhjobsearch-3-tracker.webp" type="image/webp">
+                <img src="assets/apps/fhjobsearch-3-tracker.png" alt="FHJobSearch tracker in list view, with weekly totals above jobs grouped under Saved and Applied." loading="lazy" width="600" height="1304">
+              </picture>
+              <figcaption><strong>Tracker</strong> Every application by stage, with your notes.</figcaption>
+            </figure>
+            <figure class="app-shot">
+              <picture>
+                <source srcset="assets/apps/fhjobsearch-4-dark-mode.webp" type="image/webp">
+                <img src="assets/apps/fhjobsearch-4-dark-mode.png" alt="FHJobSearch job detail screen in dark mode showing a 94 percent match, its matched keywords, and the salary range." loading="lazy" width="600" height="1304">
+              </picture>
+              <figcaption><strong>Dark mode</strong> The same detail, easier on the eyes at night.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section product-section section-tinted" id="fhwebcheck" aria-labelledby="fhwebcheck-title">
       <div class="container">
         <div class="section-heading apps-group-heading">
           <span class="eyebrow">More apps</span>
@@ -1329,7 +1428,7 @@
       </div>
     </section>
 
-    <section class="section product-section section-tinted" id="fhcams" aria-labelledby="fhcams-title">
+    <section class="section product-section" id="fhcams" aria-labelledby="fhcams-title">
       <div class="container">
         <article class="card apps-card product-card">
           <header class="product-head">
@@ -1402,7 +1501,7 @@
       </div>
     </section>
 
-    <section class="section product-section" id="fhnetworkmap" aria-labelledby="fhnetworkmap-title">
+    <section class="section product-section section-tinted" id="fhnetworkmap" aria-labelledby="fhnetworkmap-title">
       <div class="container">
         <article class="card apps-card product-card">
           <header class="product-head">
@@ -1484,7 +1583,7 @@
       </div>
     </section>
 
-    <section class="section product-section section-tinted" id="fhbuildingsearch" aria-labelledby="fhbuildingsearch-title">
+    <section class="section product-section" id="fhbuildingsearch" aria-labelledby="fhbuildingsearch-title">
       <div class="container">
         <article class="card apps-card product-card">
           <header class="product-head">
