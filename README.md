@@ -6,7 +6,7 @@ Static marketing website for FH Development Studio, hosted with GitHub Pages at 
 
 This site is one of three related repositories:
 
-- `FHDevelopmentStudio` (private) — the content and brand-asset repo: social post sets and `Assets/`. Neither app lives there.
+- `FHDevelopmentStudio` (private) — the content and brand-asset repo: social post sets and `Assets/`. No app code lives there.
 - `fh-development-studio-site` (this repository) — the public marketing site.
 - `fh-development-studio-admin` (private) — the internal Next.js operations app that this site's `admin-login.html` links into, and that receives this site's public inquiry and page-tracking submissions.
 
@@ -33,7 +33,7 @@ Each app appears in up to four places, and all of them have to agree:
 
 1. `apps.html` - the full section: icon, status and platform badges, description, "What it does", "What we built", store links, and screenshots.
 2. `index.html` - flagship cards for the lead products, and the "Also built and shipped" line.
-3. `support.html` - the app-support pointer list near the top, plus a question-and-answer section per app. Crosshair and FHDarts use this page as their App Store support URL.
+3. `support.html` - the app-support pointer list near the top, plus a question-and-answer section for each app that does not rely on its own support site or office. Crosshair and FHDarts use this page as their App Store support URL.
 4. `privacy.html` - a `content-block` per app with an `id` (for example `#fhshot`), so an app's store listing can deep-link to its own section. LetterNook uses this page as its App Store privacy URL.
 
 ### Image spec
